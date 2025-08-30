@@ -1,0 +1,207 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.sawir img {
+    animation-name: img;
+    animation-duration: 3s;
+    animation-iteration-count: 3;
+}
+
+@keyframes img {
+    from {
+        transform: scale(0.5);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+
+.rotate {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: 40px;
+    padding-top: 40px;
+    margin-left: 400px;
+    margin-top: 100px;
+    animation-name: rotate;
+    animation-duration: 2s;
+}
+
+
+
+@keyframes rotate {
+    0% {transform: rotate(0deg);}
+    90% {transform: rotate(270deg);}
+    100% {transform: rotate(360deg);
+    background-color: red;
+    border-radius: 10px;}  
+}
+
+
+.translate {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(27, 205, 237);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: 40px;
+    padding-top: 40px;
+    margin-left: 400px;
+    margin-top: 100px;
+    animation-name: translate;
+}
+
+@keyframes translate {
+    0% {
+        transform: translate(0px, 200px);
+    }
+    100%{
+        transform: translate(0px, 0px);
+        border-radius: 10px;
+        background-color: darkolivegreen;
+    }
+}
+
+
+.translate2 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(27, 205, 237);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: 40px;
+    padding-top: 40px;
+    margin-left: 400px;
+    margin-top: 100px;
+    animation-name: translate2;
+    animation-duration: 3s;
+}
+
+@keyframes translate2 {
+    0% {
+        transform: translate(0px, 400px);
+        border-radius: 10px;
+    }
+
+    100% {
+        transform: translate(0px, 50px);
+        border-radius: 10px;
+    }
+}
+
+
+.translate3 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(209, 27, 237);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: 40px;
+    padding-top: 40px;
+    margin-left: 400px;
+    margin-top: 100px;
+    animation-name: translate3;
+    animation-duration: 3s;
+}
+
+
+@keyframes translate3 {
+    0% {
+        transform: translate(200px, 0px);
+        border-radius: 10px;
+    }
+
+    100% {
+        transform: translate(0px, 0px);
+        border-radius: 10px;
+    }
+}
+
+
+
+.skew {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(211, 14, 215);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: 40px;
+    padding-top: 40px;
+    margin-left: 400px;
+    margin-top: 100px;
+    animation-name: animation-skew;
+    animation-duration: 2s;
+}
+
+
+@keyframes animation-skew {
+    0% {
+        transform: skew(0px, 180px);
+    }
+    100% {
+        transform: skew(0px, 100px);
+    }
+}
+ 
+
+.skew1 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(11, 220, 192);
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    border-radius: 20px;
+    font-weight: bold;
+    text-align: 40px;
+    padding-top: 40px;
+    margin-left: 400px;
+    margin-top: 100px;
+    animation-name: skew1; 
+    animation-duration: 3s;
+}
+
+
+@keyframes skew1 {
+    0% {
+        transform: skew(20deg,0deg);
+        background-color: rgb(17, 173, 185);
+        font-size: 25px;
+        text-align: center;
+    }
+
+    40% {
+        transform: rotate(200deg);
+        border-radius: 20px;
+        background-color: rgb(214, 28, 28);
+        font-size: 25px;
+        text-align: center;
+    }
+
+    75% {
+        transform: scale(0.5);
+        background-color: darkcyan;
+        border-radius: 20px;
+        font-size: 20px;
+        text-align: center;
+        font-weight: bolder;
+    }
+
+    100% {
+        transform: translate(-200px, 0px);
+        border-radius: 20px;
+        background-color: darkgreen;
+    }
+}
